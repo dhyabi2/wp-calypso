@@ -106,7 +106,7 @@ export default function RuleItem( {
 					</Text>
 				) }
 				{ isSuspended && (
-					<Text variant="muted">
+					<Text tone="muted">
 						{ __( 'Paused by Suspend all. Restore all will turn this rule back on.' ) }
 					</Text>
 				) }
